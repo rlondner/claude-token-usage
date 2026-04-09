@@ -1,6 +1,8 @@
-<img src="logo.svg" align="right" width="150" />
-
-# Claude Token Usage Analyzer
+<div align="center">
+  <img src="logo.svg" alt="Claude Token Usage Analyzer Logo" width="200">
+  <h1>Claude Token Usage Analyzer</h1>
+  <p>Analyze Claude Code session logs for cost and performance optimization</p>
+</div>
 
 ## Objectives
 
