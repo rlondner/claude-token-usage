@@ -1,3 +1,5 @@
+<img src="logo.svg" align="right" width="150" />
+
 # Claude Token Usage Analyzer
 
 ## Objectives
